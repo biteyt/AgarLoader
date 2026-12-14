@@ -16,12 +16,15 @@ Open Agar.io with Bite mods through AgarLoader.
 
 Keep the Google Play version of Agar.io installed on your device.
 
+Only supported Miniclip games installed directly from Google Play can be added to AgarLoader.
+
 ## Make it yours
 
 - **Auto open** starts the game automatically when you open AgarLoader.
 - **Settings → Resolution** offers Default, SD, HD and iPad HD. All four are available with Free access. Your choice applies the next time you start the game.
 - **Refresh login** reconnects Free access with one tap.
 - **VIP Key** lets you activate your VIP key. Once VIP is active, Refresh login opens the key field so you can change it.
+- **VIP → Miniclip games → Add game** lets you add another supported Miniclip game already installed from Google Play.
 - **Settings → microG settings** lets you manage your Google account inside AgarLoader.
 
 ## If the game does not open
