@@ -23,8 +23,8 @@ Only supported, original Miniclip games installed directly from Google Play can 
 - **Auto open** starts the game automatically when you open AgarLoader.
 - **Settings → Resolution** offers Default, SD, HD and iPad HD. All four are available with Free access. Your choice applies the next time you start the game.
 - **Refresh login** reconnects Free access with one tap.
-- **VIP Key** lets you activate your VIP key. Once VIP is active, Refresh login opens the key field so you can change it.
-- **VIP → Games → Add game** lets you add another supported Miniclip game already installed from Google Play.
+- **VIP Key** lets you activate your VIP key. Once VIP is active, Refresh opens VIP access with your current key filled in so you can refresh it or change it.
+- **VIP → Games → Add game** lets you add the original Agar.io installed from Google Play. More games will be supported in future updates.
 - **Settings → microG settings** lets you manage your Google account inside AgarLoader.
 
 ## If the game does not open
